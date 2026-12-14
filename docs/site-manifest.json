@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "0.20.52",
+  "version": "0.20.53",
   "url": "https://adroit-workbench.de/",
   "files": {
-    "index.html": "1ae6afbe6d13712d2e805d4f2fc5d3c57ccea420f73cb0715b67ba469a96b742",
-    "ko/index.html": "92d5cf8c8eff1ca2713498966e25b747ea24f670156418f25f6ca56085d51613",
-    "de/index.html": "7de4de11ff6115a0828d56369dd64f4d30f2b6e1b89cec052ea9905a250b3a2f",
-    "manual/index.html": "ab774794f262ccf86196ee9c24eebd153bbc5f82fd746673e6468d292048bf07",
-    "manual/ko/index.html": "7a38369b882d44dee14a985dd586e52b9b689e406967772f69effdc977564635",
-    "manual/de/index.html": "15ce85babc06bf76ad1f6f9040fd8fe706e1a60da0551626f373771a45ccfb21",
+    "index.html": "4de4c715f313b73f62a4581f71a31c7bad45961570d876c5f7b2cff43655b8ad",
+    "ko/index.html": "e8f6c6f6837936637d5e2d887ba00ed0e4dcb009e3c983684592b233bd6ae8d4",
+    "de/index.html": "f904f31eee5a8d640f3a996095cb0ba02eebf985be08caa0ed3df58345419fcf",
+    "manual/index.html": "f93214f6a14c812f0200f7ed0733f691dba8a67c28089daff47d5fd1ba7e8567",
+    "manual/ko/index.html": "b349893208103eafd025945d5e59cc4b7ccbfc501971487b3ca302705bbdac22",
+    "manual/de/index.html": "cbf34533e64282a15c92153901046c0f8fe509fa7e5a3a64c545d862379352f0",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
 }
