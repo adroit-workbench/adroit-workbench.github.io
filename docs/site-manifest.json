@@ -3,12 +3,17 @@
   "version": "0.21.12",
   "url": "https://adroit-workbench.de/",
   "files": {
-    "index.html": "f58b954704b3632974b906c861893ac99a23289059ff39d90312ae8e8f79abb4",
-    "ko/index.html": "69c45d9960d6126eb7a4887f0ece89f25113618adb31ca75c269b5285e1094ab",
-    "de/index.html": "e01aeab3543b7c0d9ade91315e390168a1c3359027bab89692813ab64bf7340c",
-    "manual/index.html": "ad6f6a47125224d79f1b121c578a5216d34d41afebc4a42484840af3f3655628",
-    "manual/ko/index.html": "8862205de9c55e7f1a91627fd4f1ad77513d6842857c0b5473c875dd7d3d9309",
-    "manual/de/index.html": "3a23b01a8bd121c90926c7f2648d5c8da3af433146abcd0c3563c02c844725d7",
-    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    "index.html": "eca0382f0e4b22ca1b0ec8949af45586c8041d971d3add705638ab21ae8a6a29",
+    "ko/index.html": "d2a1169605c8cdcbad3bcb1aba21726d628cf9cd5c72f6f4a5fdb14637e94afb",
+    "de/index.html": "be8756eac20ce8d5f2909714868c2895dcc3e9bc0b9e9402c46ff5971fa4fd86",
+    "manual/index.html": "430629785caf64093c83e7f8ec50572c4baec6f9f739e1389fef84bd55eae1aa",
+    "manual/ko/index.html": "a9c55b39fddc037f587cf73db0a0da81274bde7609216e1d880ae0d800d58b33",
+    "manual/de/index.html": "24f97974f48e09fa70b474bd320b989b47fd6784ecb5c74a35ee53f9c6bb153f",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "favicon.ico": "c15e0a68fea4fbb5c2f5a403d7dca9f81ad4159b39a4122751b00766bd6fe9ee",
+    "workbench-windows.svg": "75fc6ce65749e5e2475544181966abdb93204a376d3cfaed2dd6b79fe2af8385",
+    "workbench-macos.svg": "ed26613c796d9527dd75ad9619a4c62e8ae51290008d503113b7942f6db7e762",
+    "favicon-windows.svg": "ad8d2f099987ce13dd365147fc2e565cbb58f24f1dabf6ea20bc73a6948c5a42",
+    "favicon-macos.svg": "556bc0efda2eb623946b3f764a8a861866989bf63ae8310300586b387a8c4cb1"
   }
 }
