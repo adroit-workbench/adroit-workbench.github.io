@@ -10,10 +10,10 @@
     "manual/ko/index.html": "641ac84e0d9822c2b005f9ba84b6ebcea30ddb4eee0144a7018cf6b4dc6062f2",
     "manual/de/index.html": "088d1712a76efe4d9b0a68bede218333e2a6fa5989ba0122acfbeef6f25e1c17",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "favicon.ico": "d39f253bdea8f4dd780cdde3bdab31c70813bf326521a06e2016089300e10e0c",
-    "workbench-windows.svg": "a02a3e790b2812a30e72597a56715a497284dc5f82f65b24eee8a812359ddb68",
-    "workbench-macos.svg": "6ffa8052eea639025151b41c65ad190a9e6d8894857e11d206a0a76fc07baa41",
-    "favicon-windows.svg": "a893f0d447615b44dfec44d02e9e1c0acd0cfd5f8a92dcb06782f857c2cfa385",
-    "favicon-macos.svg": "629c44bb4033fb5003539147d46bfce17e78d7015a2ca6f4351bd93947115f83"
+    "favicon.ico": "44b3d06ae9caa417e92c7902fc4c58ec382f48a56e91bf5efd91bd306e53f5cd",
+    "workbench-windows.svg": "d82faba1e1100a63081be0c962a58a6dc08c004f58e2eaf1b3a92e970c7146c0",
+    "workbench-macos.svg": "1748066d26ea9dff418e0834219a64fba6d5aa824225f468301ff7949167fbcd",
+    "favicon-windows.svg": "e696cee16ee721ee9ff5c35790a6436bd3a6e7f70ecb5372663b85cf1b95c333",
+    "favicon-macos.svg": "a70e60a7878290c122f7057132850f72065e32eea1e67a25c7b5f3f34aab2195"
   }
 }
